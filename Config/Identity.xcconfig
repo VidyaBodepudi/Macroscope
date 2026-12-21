@@ -1,0 +1,4 @@
+// Identity (OD-2). Exactly two files hold the prefix: this one and Sources/MacroscopeIPC/Identity.swift.
+// Placeholders: replace both before any signed build (T2.0). scripts/check-identity.sh keeps them equal.
+MACROSCOPE_ID_PREFIX = io.macroscope
+DEVELOPMENT_TEAM = XXXXXXXXXX
